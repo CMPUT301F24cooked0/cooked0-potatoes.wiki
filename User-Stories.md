@@ -48,39 +48,39 @@ US 01.07.01 SP X R X | As an entrant, I want to be identified by my device, so t
 
 ## Organizer
 
-US 02.01.01 SP X R X | As a an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app
+US 02.01.01 SP 5 R X | As a an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app
 
-US 02.01.04 SP X R X | As an organizer I want to store hash data of the generated QR code in my database
+US 02.01.04 SP 1 R X | As an organizer I want to store hash data of the generated QR code in my database
 
-US 02.02.01 SP X R X | As an organizer I want to view the list of entrants who joined my event waiting list
+US 02.02.01 SP 1 R X | As an organizer I want to view the list of entrants who joined my event waiting list
 
-US 02.02.02 SP X R X | As an organizer I want to see on a map where entrants joined my event waiting list from.
+US 02.02.02 SP 5 R X | As an organizer I want to see on a map where entrants joined my event waiting list from.
 
-US 02.03.01 SP X R X | As an organizer I want to OPTIONALLY limit the number of entrants who can join my waiting list
+US 02.03.01 SP 1 R X | As an organizer I want to OPTIONALLY limit the number of entrants who can join my waiting list
 
-US 02.04.01 SP X R X | As an organizer I want to upload an event poster to provide visual information to entrants
+US 02.04.01 SP 2 R X | As an organizer I want to upload an event poster to provide visual information to entrants
 
-US 02.04.02 SP X R X | As an organizer I want to update an event poster to provide visual information to entrants
+US 02.04.02 SP 2 R X | As an organizer I want to update an event poster to provide visual information to entrants
 
-US 02.05.01 SP X R X | As an organizer I want to send a notification to chosen entrants to sign up for events
+US 02.05.01 SP 3 R X | As an organizer I want to send a notification to chosen entrants to sign up for events
 
-US 02.05.02 SP X R X | As an organizer I want to set the system to sample a specified number of attendees to register for the event
+US 02.05.02 SP 1 R X | As an organizer I want to set the system to sample a specified number of attendees to register for the event
 
-US 02.05.03 SP X R X | As an organizer I want to be able to draw a replacement applicant from the pooling system when a previously selected applicant cancels or rejects the invitation
+US 02.05.03 SP 1 R X | As an organizer I want to be able to draw a replacement applicant from the pooling system when a previously selected applicant cancels or rejects the invitation
 
-US 02.06.03 SP X R X | As an organizer I want to view a list of all chosen entrants who are invited to apply
+US 02.06.03 SP 1 R X | As an organizer I want to view a list of all chosen entrants who are invited to apply
 
-US 02.06.03 SP X R X | As an organizer I want to see a list of all the canceled entrants
+US 02.06.03 SP 1 R X | As an organizer I want to see a list of all the canceled entrants
 
-US 02.06.04 SP X R X | As an organizer I want to see a final list of entrants who enrolled for the event
+US 02.06.04 SP 1 R X | As an organizer I want to see a final list of entrants who enrolled for the event
 
-US 02.06.05 SP X R X | As an organizer I want to cancel entrants that declined signing up for the event
+US 02.06.05 SP 2 R X | As an organizer I want to cancel entrants that declined signing up for the event
 
-US 02.07.01 SP X R X | As an organizer I want to send notifications to all entrants on the waiting list
+US 02.07.01 SP 3 R X | As an organizer I want to send notifications to all entrants on the waiting list
 
-US 02.07.02 SP X R X | As an organizer I want to send notifications to all selected entrants
+US 02.07.02 SP 3 R X | As an organizer I want to send notifications to all selected entrants
 
-US 02.07.03 SP X R X | As an organizer I want to send a notification to all canceled entrants
+US 02.07.03 SP 3 R X | As an organizer I want to send a notification to all canceled entrants
 
 ## Admin
 
