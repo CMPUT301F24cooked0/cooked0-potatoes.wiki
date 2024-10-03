@@ -84,18 +84,18 @@ US 02.07.03 SP 3 R X | As an organizer I want to send a notification to all canc
 
 ## Admin
 
-US 03.01.01 SP X R X | As an administrator, I want to be able to remove events.
+US 03.01.01 SP 2 R X | As an administrator, I want to be able to remove events.
 
-US 03.02.01 SP X R X | As an administrator, I want to be able to remove profiles.
+US 03.02.01 SP 2 R X | As an administrator, I want to be able to remove profiles.
 
-US 03.03.01 SP X R X | As an administrator, I want to be able to remove images.
+US 03.03.01 SP 2 R X | As an administrator, I want to be able to remove images.
 
-US 03.03.02 SP X R X | As an administrator, I want to be able to remove hashed QR code data
+US 03.03.02 SP 2 R X | As an administrator, I want to be able to remove hashed QR code data
 
-US 03.04.01 SP X R X | As an administrator, I want to be able to browse events.
+US 03.04.01 SP 1 R X | As an administrator, I want to be able to browse events.
 
-US 03.05.01 SP X R X | As an administrator, I want to be able to browse profiles.
+US 03.05.01 SP 1 R X | As an administrator, I want to be able to browse profiles.
 
-US 03.06.01 SP X R X | As an administrator, I want to be able to browse images.
+US 03.06.01 SP 1 R X | As an administrator, I want to be able to browse images.
 
-US 03.07.01 SP X R X | As an administrator I want to remove facilities that violate app policy
+US 03.07.01 SP 3 R X | As an administrator I want to remove facilities that violate app policy
