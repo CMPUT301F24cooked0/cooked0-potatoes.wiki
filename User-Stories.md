@@ -6,9 +6,15 @@ As a , I want .
 
 These descriptions may change to correct omissions and clarify noticed issues. New requirements will be introduced for the final project part.
 
+**All user stories follow the format `US <user_id>.<type_id>.<story_id> SP <story_points> R <risk> | <story>`**
+
+Where story points are in the integer range [1, 5] and risk is in the integer range [0, 2].
+
+User ID 1 is for entrants in the lottery system, user ID 2 is for organizers, and user ID 3 is for administrators.
+
 ## User:
 
-US 01.01.01 As an entrant, I want to join the waiting list for a specific event
+US 01.01.01 SP 1 R 1 | As an entrant, I want to join the waiting list for a specific event
 
 US 01.01.02 As an entrant, I want to unjoin a waiting list for a specific event
 
