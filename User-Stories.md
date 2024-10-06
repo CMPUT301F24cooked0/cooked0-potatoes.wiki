@@ -12,6 +12,8 @@ Where story points are in the integer range [1, 5] and risk is in the integer ra
 
 User ID 1 is for entrants in the lottery system, user ID 2 is for organizers, and user ID 3 is for administrators.
 
+TODO point out which user stories will be done by halfway checkpoint
+
 ## User
 
 US 01.01.01 SP 1 R X | As an entrant, I want to join the waiting list for a specific event
@@ -49,6 +51,8 @@ US 01.07.01 SP 5? R X | As an entrant, I want to be identified by my device, so 
 ## Organizer
 
 US 02.01.01 SP 5 R X | As a an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app
+
+US 02.01.02 SP X R X | As an organizer I want to create and manage my facility profile
 
 US 02.01.04 SP 1 R X | As an organizer I want to store hash data of the generated QR code in my database
 
