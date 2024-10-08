@@ -28,7 +28,7 @@ US 01.03.01 SP 2 R 2 HWCP Y | As an entrant, I want to upload a profile picture 
 
 US 01.03.02 SP 1 R 1 HWCP Y | As an entrant, I want remove profile picture if need be
 
-US 01.03.03 SP 3 R 2 HWCP Y | As an entrant, I want my profile picture to be deterministically generated from my profile name if I haven't uploaded a profile image yet.
+US 01.03.03 SP 3 R 2 HWCP Y | As an entrant, I want my profile picture to be deterministically generated from my profile name if I haven't uploaded a profile image yet
 
 US 01.04.01 SP 3 R 3 HWCP N | As an entrant, I want to receive notification when chosen from the waiting list (when I "win" the lottery)
 
@@ -58,7 +58,7 @@ US 02.01.03 SP 4 R 2 HWCP Y | As an organizer, I want to create and manage my fa
 
 US 02.02.01 SP 1 R 1 HWCP Y | As an organizer, I want to view the list of entrants who joined my event waiting list
 
-US 02.02.02 SP 5 R 3 HWCP N | As an organizer, I want to see on a map where entrants joined my event waiting list from.
+US 02.02.02 SP 5 R 3 HWCP N | As an organizer, I want to see on a map where entrants joined my event waiting list from
 
 US 02.03.01 SP 1 R 1 HWCP Y | As an organizer, I want to OPTIONALLY limit the number of entrants who can join my waiting list
 
@@ -88,18 +88,18 @@ US 02.07.03 SP 3 R 3 HWCP N | As an organizer, I want to send a notification to 
 
 ## Admin
 
-US 03.01.01 SP 2 R 1 HWCP Y | As an administrator, I want to be able to remove events.
+US 03.01.01 SP 2 R 1 HWCP Y | As an administrator, I want to be able to remove events
 
-US 03.02.01 SP 2 R 1 HWCP Y | As an administrator, I want to be able to remove profiles.
+US 03.02.01 SP 2 R 1 HWCP Y | As an administrator, I want to be able to remove profiles
 
-US 03.03.01 SP 2 R 1 HWCP Y | As an administrator, I want to be able to remove images.
+US 03.03.01 SP 2 R 1 HWCP Y | As an administrator, I want to be able to remove images
 
 US 03.03.02 SP 2 R 1 HWCP N | As an administrator, I want to be able to remove hashed QR code data
 
-US 03.04.01 SP 1 R 1 HWCP Y | As an administrator, I want to be able to browse events.
+US 03.04.01 SP 1 R 1 HWCP Y | As an administrator, I want to be able to browse events
 
-US 03.05.01 SP 1 R 1 HWCP Y | As an administrator, I want to be able to browse profiles.
+US 03.05.01 SP 1 R 1 HWCP Y | As an administrator, I want to be able to browse profiles
 
-US 03.06.01 SP 1 R 2 HWCP Y | As an administrator, I want to be able to browse images.
+US 03.06.01 SP 1 R 2 HWCP Y | As an administrator, I want to be able to browse images
 
 US 03.07.01 SP 3 R 2 HWCP Y | As an administrator, I want to remove facilities that violate app policy
