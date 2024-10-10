@@ -12,8 +12,6 @@ Where story points are in the integer range [1, 5] and risk is in the integer ra
 
 User ID 1 is for entrants in the lottery system, user ID 2 is for organizers, and user ID 3 is for administrators.
 
-TODO point out which user stories will be done by halfway checkpoint
-
 ## User
 
 US 01.01.01 SP 1 R 1 HWCP N | As an entrant, I want to join the waiting list for a specific event
