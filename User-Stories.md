@@ -46,7 +46,7 @@ US 01.06.02 | SP 4 | RE 2 | HWCP N | As an entrant, I want to be able to sign up
 
 US 01.07.01 | SP 3 | RE 3 | HWCP Y | As an entrant, I want to be identified by my device, so that I don't have to use a username and password
 
-US 01.08.01 | SP 2 | RE 2 | HWCP N | As an entrant, I want to be warned before joining a waiting list that requires geolocation.
+US 01.08.01 | SP 2 | RE 2 | HWCP N | As an entrant, I want to be warned before joining a waiting list that requires geolocation
 
 ## Organizer
 
@@ -60,7 +60,7 @@ US 02.02.01 | SP 1 | RE 1 | HWCP Y | As an organizer, I want to view the list of
 
 US 02.02.02 | SP 5 | RE 3 | HWCP N | As an organizer, I want to see on a map where entrants joined my event waiting list from
 
-US 02.02.03 | SP 2 | RE 2 | HWCP N | As an organizer, I want to enable or disable the geolocation requirement for my event.
+US 02.02.03 | SP 2 | RE 2 | HWCP N | As an organizer, I want to enable or disable the geolocation requirement for my event
 
 US 02.03.01 | SP 1 | RE 1 | HWCP Y | As an organizer, I want to OPTIONALLY limit the number of entrants who can join my waiting list
 
