@@ -16,21 +16,21 @@ User ID 1 is for entrants in the lottery system, user ID 2 is for organizers, an
 
 US 01.01.01 | SP 1 | RE 1 | HWCP N | As an entrant, I want to join the waiting list for a specific event
 
-US 01.01.02 | SP 1 | RE 1 | HWCP N | As an entrant, I want to unjoin a waiting list for a specific event
+US 01.01.02 | SP 1 | RE 1 | HWCP N | As an entrant, I want to leave the waiting list for a specific event
 
-US 01.02.01 | SP 1 | RE 1 | HWCP Y | As an entrant, I want to provide my personal information such as name, email and optional phone number in the app
+US 01.02.01 | SP 1 | RE 1 | HWCP Y | As an entrant, I want to provide my personal information such as name, email, and optional phone number in the app
 
-US 01.02.02 | SP 1 | RE 1 | HWCP Y | As an entrant, I want to update information such as name, email and contact information on my profile
+US 01.02.02 | SP 1 | RE 1 | HWCP Y | As an entrant, I want to update information such as name, email, and contact information on my profile
 
 US 01.03.01 | SP 2 | RE 2 | HWCP Y | As an entrant, I want to upload a profile picture for a more personalized experience
 
-US 01.03.02 | SP 1 | RE 1 | HWCP Y | As an entrant, I want remove profile picture if need be
+US 01.03.02 | SP 1 | RE 1 | HWCP Y | As an entrant, I want to remove my profile picture if need be
 
 US 01.03.03 | SP 3 | RE 2 | HWCP Y | As an entrant, I want my profile picture to be deterministically generated from my profile name if I haven't uploaded a profile image yet
 
-US 01.04.01 | SP 3 | RE 3 | HWCP N | As an entrant, I want to receive notification when chosen from the waiting list (when I "win" the lottery)
+US 01.04.01 | SP 3 | RE 3 | HWCP N | As an entrant, I want to receive a notification when chosen from the waiting list (when I "win" the lottery)
 
-US 01.04.02 | SP 3 | RE 3 | HWCP N | As an entrant, I want to receive notification of not chosen on the app (when I "lose" the lottery)
+US 01.04.02 | SP 3 | RE 3 | HWCP N | As an entrant, I want to receive notification of not being chosen on the app (when I "lose" the lottery)
 
 US 01.04.03 | SP 4 | RE 2 | HWCP N | As an entrant, I want to opt out of receiving notifications from organizers and admin
 
@@ -42,9 +42,11 @@ US 01.05.03 | SP 1 | RE 1 | HWCP Y | As an entrant, I want to be able to decline
 
 US 01.06.01 | SP 4 | RE 2 | HWCP N | As an entrant, I want to view event details within the app by scanning the promotional QR code
 
-US 01.06.02 | SP 4 | RE 2 | HWCP N | As an entrant, I want to be able to be sign up for an event by scanning the QR code
+US 01.06.02 | SP 4 | RE 2 | HWCP N | As an entrant, I want to be able to sign up for an event by scanning the QR code
 
 US 01.07.01 | SP 3 | RE 3 | HWCP Y | As an entrant, I want to be identified by my device, so that I don't have to use a username and password
+
+US 01.08.01 | SP 2 | RE 2 | HWCP N | As an entrant, I want to be warned before joining a waiting list that requires geolocation.
 
 ## Organizer
 
@@ -57,6 +59,8 @@ US 02.01.03 | SP 4 | RE 2 | HWCP Y | As an organizer, I want to create and manag
 US 02.02.01 | SP 1 | RE 1 | HWCP Y | As an organizer, I want to view the list of entrants who joined my event waiting list
 
 US 02.02.02 | SP 5 | RE 3 | HWCP N | As an organizer, I want to see on a map where entrants joined my event waiting list from
+
+US 02.02.03 | SP 2 | RE 2 | HWCP N | As an organizer I want to enable or disable the geolocation requirement for my event.
 
 US 02.03.01 | SP 1 | RE 1 | HWCP Y | As an organizer, I want to OPTIONALLY limit the number of entrants who can join my waiting list
 
