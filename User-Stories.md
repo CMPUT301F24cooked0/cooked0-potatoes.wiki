@@ -60,7 +60,7 @@ US 02.02.01 | SP 1 | RE 1 | HWCP Y | As an organizer, I want to view the list of
 
 US 02.02.02 | SP 5 | RE 3 | HWCP N | As an organizer, I want to see on a map where entrants joined my event waiting list from
 
-US 02.02.03 | SP 2 | RE 2 | HWCP N | As an organizer I want to enable or disable the geolocation requirement for my event.
+US 02.02.03 | SP 2 | RE 2 | HWCP N | As an organizer, I want to enable or disable the geolocation requirement for my event.
 
 US 02.03.01 | SP 1 | RE 1 | HWCP Y | As an organizer, I want to OPTIONALLY limit the number of entrants who can join my waiting list
 
@@ -76,17 +76,17 @@ US 02.05.03 | SP 1 | RE 1 | HWCP Y | As an organizer, I want to be able to draw 
 
 US 02.06.01 | SP 1 | RE 1 | HWCP Y | As an organizer, I want to view a list of all chosen entrants who are invited to apply
 
-US 02.06.02 | SP 1 | RE 1 | HWCP Y | As an organizer, I want to see a list of all the canceled entrants
+US 02.06.02 | SP 1 | RE 1 | HWCP Y | As an organizer, I want to see a list of all the cancelled entrants
 
 US 02.06.03 | SP 1 | RE 1 | HWCP Y | As an organizer, I want to see a final list of entrants who enrolled for the event
 
-US 02.06.04 | SP 2 | RE 1 | HWCP Y | As an organizer, I want to cancel entrants that did not sign up for the event
+US 02.06.04 | SP 2 | RE 1 | HWCP Y | As an organizer, I want to cancel entrants who did not sign up for the event
 
 US 02.07.01 | SP 3 | RE 3 | HWCP N | As an organizer, I want to send notifications to all entrants on the waiting list
 
 US 02.07.02 | SP 3 | RE 3 | HWCP N | As an organizer, I want to send notifications to all selected entrants
 
-US 02.07.03 | SP 3 | RE 3 | HWCP N | As an organizer, I want to send a notification to all canceled entrants
+US 02.07.03 | SP 3 | RE 3 | HWCP N | As an organizer, I want to send a notification to all cancelled entrants
 
 ## Admin
 
