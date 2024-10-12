@@ -30,7 +30,7 @@ US 01.03.03 | SP 3 | RE 2 | HWCP Y | As an entrant, I want my profile picture to
 
 US 01.04.01 | SP 3 | RE 3 | HWCP N | As an entrant, I want to receive a notification when chosen from the waiting list (when I "win" the lottery)
 
-US 01.04.02 | SP 3 | RE 3 | HWCP N | As an entrant, I want to receive notification of not being chosen on the app (when I "lose" the lottery)
+US 01.04.02 | SP 3 | RE 3 | HWCP N | As an entrant, I want to receive a notification of not being chosen on the app (when I "lose" the lottery)
 
 US 01.04.03 | SP 4 | RE 2 | HWCP N | As an entrant, I want to opt out of receiving notifications from organizers and admin
 
