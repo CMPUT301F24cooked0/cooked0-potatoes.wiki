@@ -1,1 +1,1 @@
-[Screens PDF](Screens.pdf)
+![Administrator Management Pages](https://github.com/user-attachments/assets/67170d6e-4ab9-4c86-af60-20297a2c0629)
