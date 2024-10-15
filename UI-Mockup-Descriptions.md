@@ -1,1 +1,1 @@
-![Administrator Management Pages](https://github.com/user-attachments/assets/67170d6e-4ab9-4c86-af60-20297a2c0629)
+![cooked0_figma_UI_Mockups+Descriptions](https://github.com/user-attachments/assets/62ae6c77-4c01-47f5-90c1-b4e842c4f050)
