@@ -1,1 +1,1 @@
-![cooked0_figma_UI_Mockups+Descriptions](https://github.com/user-attachments/assets/62ae6c77-4c01-47f5-90c1-b4e842c4f050)
+![cooked0_figma_UI_Mockups+Descriptions](https://github.com/user-attachments/assets/732725c3-204a-42ac-bfb3-3dbcbbb2ce7d)
