@@ -6,4 +6,4 @@
 
 ## [Screens](Screens)
 
-## [Diagram](Diagram)
+## [Diagram](Use-Case-Storyboard)
