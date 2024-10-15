@@ -4,6 +4,6 @@
 
 ## [User Stories](User-Stories)
 
-## [Screens](Screens)
+## [UI Mockup Descriptions](UI-Mockup-Descriptions)
 
 ## [Storyboard Sequences](Storyboard-Sequences)
