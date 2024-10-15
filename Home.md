@@ -7,4 +7,3 @@
 ## [Storyboard Sequences](Storyboard-Sequences)
 
 ## [UI Mockup Descriptions](UI-Mockup-Descriptions)
-
