@@ -5,11 +5,11 @@ Ali (aanish)
 Brandon (bpard)
 Ishaan (ichandel)
 
-## Missing:
+### Missing:
 \\ Cedric (cjbouche) - tonsilitis
 
 
-## Topics covered:
+### Topics covered:
 
 ```
 - Rehashing User Stories Point and risk levels.
