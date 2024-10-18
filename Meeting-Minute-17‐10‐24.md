@@ -1,5 +1,5 @@
 ### Opening
-> Meeting held after lab 7 demo in usual lab room.
+> Meeting held after lab 7 demo in ETLC building in room ETLC E1-003.
 
 
 ### Attendance
