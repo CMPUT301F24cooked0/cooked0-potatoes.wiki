@@ -1,4 +1,5 @@
-Attendees:
+### Attendees:
+
 Auroni (auroni)
 Daniyal (dabbas)
 Ali (aanish)
@@ -11,7 +12,7 @@ Ishaan (ichandel)
 
 ### Topics covered:
 
-```
-- Rehashing User Stories Point and risk levels.
-- Reassigning Half-way Checkpoint Deliverables.
-```
+
+> - Rehashing User Stories Point and risk levels.
+> - Reassigning Half-way Checkpoint Deliverables.
+
