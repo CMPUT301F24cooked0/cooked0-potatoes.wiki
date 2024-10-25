@@ -11,9 +11,21 @@
 
 > - Review User Stories
 > - Touch base on what has been completed so far
+> - Add title to mockup screens to make them easier to recognize
 
 
 ### Topics covered:
+> - Add more user stories since deadline is extended
+
+> - Feedback for part 2 (update all this by part 3 deadline): 
+> - User Stories missing in Case flow
+  - US.01.03.03 missing from both mockup and storyboard
+  - US.01.07.01 
+  - US.02.01.02 not shown how qr code is generated and how it's stored in the system 
+  - US.02.01.02 not shown how qr code is generated and how it's stored in the system  
+  - US.02.03.01 In story board but done later
+  - US.03.07.01 showed how to remove facility but no user story label
+  - US.01.08.01 mistakenly written as 01.07.01
 
 
 ### Tasks Completed:
@@ -23,5 +35,4 @@
 
 
 ### Submitted by:
-
 > Ali Anish (aanish)
