@@ -1,0 +1,1 @@
+Meeting held after lab 7 demo in ETLC building in room ETLC E1-003.
