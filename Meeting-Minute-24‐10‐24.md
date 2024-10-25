@@ -23,7 +23,7 @@
  
 > - US.01.03.03 missing from both mockup and storyboard
 > - US.01.07.01 
-> - US.02.01.02 not shown how qr code is generated and how it's stored in the system 
+> - US.02.01.01 not shown how qr code is generated and how it's stored in the system 
 > - US.02.01.02 not shown how qr code is generated and how it's stored in the system  
 > - US.02.03.01 In story board but done later
 > - US.03.07.01 showed how to remove facility but no user story label
