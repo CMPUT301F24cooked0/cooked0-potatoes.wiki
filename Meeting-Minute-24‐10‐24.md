@@ -22,7 +22,7 @@
 ### Feedback for Project Part 2 (missing the following in mockup/case flow): 
  
 > - US.01.03.03 missing from both mockup and storyboard
-> - US.01.07.01 
+> - US.01.07.01 Not displayed in storyboard
 > - US.02.01.01 Not shown how QR code is generated and how it's stored in the system 
 > - US.02.01.02 Not shown how QR code is generated and how it's stored in the system  
 > - US.02.03.01 In story board but done later
