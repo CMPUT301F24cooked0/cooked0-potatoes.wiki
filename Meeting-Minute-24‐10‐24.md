@@ -3,7 +3,7 @@
 
 
 ### Attendance
-> - Brandon Pard(bpard) absent due to splinter, 
+> - Brandon Pard(bpard) ER visit, 
 > - Ishaan Chandel (ichandel) sick
 > - Daniyal Abbas(dabbas) sick.
 
@@ -19,13 +19,13 @@
 
 Feedback for part 2 (missing the following in mockup/case flow): 
  
-  - US.01.03.03 missing from both mockup and storyboard
-  - US.01.07.01 
-  - US.02.01.02 not shown how qr code is generated and how it's stored in the system 
-  - US.02.01.02 not shown how qr code is generated and how it's stored in the system  
-  - US.02.03.01 In story board but done later
-  - US.03.07.01 showed how to remove facility but no user story label
-  - US.01.08.01 mistakenly written as 01.07.01
+> - US.01.03.03 missing from both mockup and storyboard
+> - US.01.07.01 
+> - US.02.01.02 not shown how qr code is generated and how it's stored in the system 
+> - US.02.01.02 not shown how qr code is generated and how it's stored in the system  
+> - US.02.03.01 In story board but done later
+> - US.03.07.01 showed how to remove facility but no user story label
+> - US.01.08.01 mistakenly written as 01.07.01
 
 Fix and submit all these changes by Project Part 3 deadline
 
