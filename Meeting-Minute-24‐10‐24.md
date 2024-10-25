@@ -17,7 +17,7 @@
 ### Topics covered:
 > - Add more user stories since deadline is extended
 
-Feedback for part 2 (missing the following in mockup/case flow): 
+### Feedback for part 2 (missing the following in mockup/case flow): 
  
 > - US.01.03.03 missing from both mockup and storyboard
 > - US.01.07.01 
@@ -26,8 +26,8 @@ Feedback for part 2 (missing the following in mockup/case flow):
 > - US.02.03.01 In story board but done later
 > - US.03.07.01 showed how to remove facility but no user story label
 > - US.01.08.01 mistakenly written as 01.07.01
-
-Fix and submit all these changes by Project Part 3 deadline
+> 
+> Fix and submit all these changes by Project Part 3 deadline
 
 
 ### Tasks Completed:
