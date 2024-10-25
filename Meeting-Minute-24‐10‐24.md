@@ -3,7 +3,9 @@
 
 
 ### Attendance
-> Brandon Pard(bpard) absent due to splinter, Ishaan Chandel (ichandel) sick and Daniyal Abbas(dabbas) sick.
+> - Brandon Pard(bpard) absent due to splinter, 
+> - Ishaan Chandel (ichandel) sick
+> - Daniyal Abbas(dabbas) sick.
 
 ### Goals set by Team Manager:
 
