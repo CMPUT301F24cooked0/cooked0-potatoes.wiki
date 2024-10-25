@@ -7,14 +7,17 @@
 > - Ishaan Chandel (ichandel) sick
 > - Daniyal Abbas(dabbas) sick.
 
+
 ### Topics covered:
 > - Add more user stories since deadline is extended
+
 
 ### Goals set by Team Manager:
 
 > - Review User Stories
 > - Touch base on what has been completed so far
 > - Add title to mockup screens to make them easier to recognize
+
 
 ### Feedback for Project Part 2 (missing the following in mockup/case flow): 
  
