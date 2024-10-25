@@ -29,6 +29,7 @@
 > - US.03.07.01 Showed how to remove facility but no user story label
 > - US.01.08.01 Mistakenly written as 01.07.01
 > - US 03.03.02/US 02.01.01 When admin deletes QR code, it automatically regenerates a new one (organizer needs to be able to download the new one)
+
 > **Fix and submit all these changes by Project Part 3 deadline**
 
 
