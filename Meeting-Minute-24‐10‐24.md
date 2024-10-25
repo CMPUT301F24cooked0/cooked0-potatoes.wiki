@@ -18,7 +18,7 @@
 > - Add more user stories since deadline is extended
 
 Feedback for part 2 (update all this by part 3 deadline): 
-   User Stories missing in Case flow
+  -User Stories missing in Case flow
   - US.01.03.03 missing from both mockup and storyboard
   - US.01.07.01 
   - US.02.01.02 not shown how qr code is generated and how it's stored in the system 
