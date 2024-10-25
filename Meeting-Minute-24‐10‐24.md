@@ -27,7 +27,7 @@
 > - US.03.07.01 showed how to remove facility but no user story label
 > - US.01.08.01 mistakenly written as 01.07.01
 > 
-> Fix and submit all these changes by Project Part 3 deadline
+> **Fix and submit all these changes by Project Part 3 deadline**
 
 
 ### Tasks Completed:
