@@ -9,7 +9,7 @@
 
 
 ### Topics covered:
-> - Add more user stories since deadline is extended
+> - Add more user stories to Halfway Checkpoint since deadline is extended
 
 
 ### Goals set by Team Manager:
