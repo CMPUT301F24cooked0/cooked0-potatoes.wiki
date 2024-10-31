@@ -1,99 +1,67 @@
-# Administrator
+# CRC Cards
 
-| Responsibilities                                  | Collaborators |
-|---------------------------------------------------|---------------|
-| Store information about an administrator account  | Event         |
-| Extends Role                                      | Role          |
-| Browse events, profiles, and images               | Entrant       |
-| Remove events, profiles, and images               | Organizer     |
-| Invalidating QR codes                             | Facility      |
-| Edit and remove facilities                        | QRCode        |
+## User
 
-# Entrant
+| Responsibilities | Collaborators |
+| - | - |
+| Store entrant's name | - |
+| Store entrant's email | - |
+| Store entrant's phone number (if any) | - |
+| Store entrant's profile picture | - |
+| Keep track of whether user is an admin | - |
+| Link to organizer's facility (if any) | Facility |
+| Store entrant's notification preference | - |
 
-| Responsibilities                                                        | Collaborators       |
-|-------------------------------------------------------------------------|---------------------|
-| Provide, store, and update entrant information                          | Event               |
-| Provide, update, and remove profile picture                             | QRCode              |
-| Extends Role                                                            | User Pool           |
-| Scan QRCodes to view event details and register                         | Role                |
-| Cancel event registration                                               | Notification System |
-| Accept and decline event invitations                                    | Administrator       |
-| Auto-join and leave waitlists                                           |                     |
-| Recieve and opt-out of notifications of event registration and statuses |                     |
-| Geolocation storage                                                     |                     |
-| Store and handle device id                                              |                     |
+## Facility
 
-# Organizer
+| Responsibilities | Collaborators |
+| - | - |
+| Store facility's name | - |
+| Store facility's location | - |
+| Link to facility's events | Event |
 
-| Responsibilities                                                               | Collaborators       |
-|--------------------------------------------------------------------------------|---------------------|
-| Provide, store, and update organizer information                               | Event               |
-| Provide, update, and remove profile picture                                    | Facility            |
-| Create and manage facility profiles and its pictures                           | Administrator       |
-| Upload and update event posters                                                | QRCode              |
-| Extends Role                                                                   | User Pool           |
-| Create and manage events                                                       | Role                |
-| View and manage waitlists                                                      | Notification System |
-| Monitor entrant participation, including geolocation verification              |                     |
-| Set registration limit and event sampling rules                                |                     |
-| Send notifications to entrants (event registration, cancellation, withdrawals) |                     |
-| Draw replacement entrants, if cancellations occur                              |                     |
-| View final list of confirmed participants                                      |                     |
+## Event
 
-# Event
+| Responsibilities | Collaborators |
+| - | - |
+| Store event's name | - |
+| Store event's date/time | - |
+| Store event's capacity | - |
+| Store event's poster picture | - |
+| Link to event's current QRCode | QRCode |
+| Link to event's entrant pool | EntrantPool |
 
-| Responsibilities                                      | Collaborators |
-|-------------------------------------------------------|---------------|
-| Store event details (name, date, time, capacity)      | Organizer     |
-| Store event poster image                              | Facility      |
-| Allow organizers to update information                | QRCode        |
-| Manage notification of registration status            | Administrator |
-| Geolocation verification                              | User Pool     |
-| Interface with QRCode for event registration          |               |
-| Work with User Pool to handle registration processes  |               |
+## QRCode
 
-# Role
+| Responsibilities | Collaborators |
+| - | - |
+| Store string which the QR code represents | - |
+| Generate QR Code image | - |
 
-| Responsibilities                                     | Collaborators |
-|------------------------------------------------------|---------------|
-| Initialize and store preliminary profile information | Entrants      |
-| Initialize role privileges and actions               | Organizers    |
-| Create and manage facility profiles and its pictures | Administrator |
+## EntrantPool
 
-# QRCode
+| Responsibilities | Collaborators |
+| - | - |
+| Link to entrant pool's entrant statuses | EntrantStatus |
+| Manage entrants in the pool and their statuses | EntrantStatus |
+| Draw entrants from the pool | EntrantStatus |
 
-| Responsibilities                                                 | Collaborators |
-|------------------------------------------------------------------|---------------|
-| Generate and store unique QR Codes for events in the database    | Entrant       |
-| Use the camera                                                   | Organizer     |
-| Scan and recognize QR Codes for event details and registration   | Event         |
-| Verify entrant registration status to display correct event view | Administrator |
+## EntrantStatus
 
-# User Pool
+| Responsibilities | Collaborators |
+| - | - |
+| Connect a user (implicitly an entrant) to their status in an event's entrant pool | User, EntrantPool, Status |
+| Store the location from which the entrant joined the event | - |
+| Send notifications to users | NotificationSender |
 
-| Responsibilities                                                           | Collaborators       |
-|----------------------------------------------------------------------------|---------------------|
-| Manage waitlists for events                                                | Entrant             |
-| Randomly select a specific number of registered entrants for participation | Organizer           |
-| Handle cancellations, declination, withdrawals and draw replacements       | Event               |
-| Track entrant registration status (selected, waitlist, declined, etc.)     | Administrator       |
-| Handle entrant status updates from selections in notifications             | Notification System |
+## \<\<enumeration\>\> Status
 
-# Facility
+| Responsibilities | Collaborators |
+| - | - |
+| Enumerate the possible statuses that entrant's can have in an event's entrant pool | EntrantStatus |
 
-| Responsibilities                                         | Collaborators |
-|----------------------------------------------------------|---------------|
-| Store and update facility information (name and address) | Organizer     |
-| Allow organizers to create and manage facility profiles  | Event         |
-| Store and update facility profile images                 | Entrant       |
+## \<\<static\>\> NotificationSender
 
-# Notification System
-
-| Responsibilities                            | Collaborators |
-|---------------------------------------------|---------------|
-| Send notifications to entrants              | Event         |
-| Handle opt-out preferences for entrants     | Entrant       |
-| Track entrants who opt-out of notifications | Organizer     |
-| Handle entrant selections in notifications  | User Pool     |
-|                                             | Administrator |
+| Responsibilities | Collaborators |
+| - | - |
+| Send notifications to users | User |
