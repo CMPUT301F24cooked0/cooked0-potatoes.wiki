@@ -2,10 +2,10 @@
 
 ## TODO
 
-> ### Overall
-> - [ ] JavaDocs
-> - [ ] General Descriptive Comments
-> - [ ] Unit Tests
+### Overall
+- [ ] JavaDocs
+- [ ] General Descriptive Comments
+- [ ] Unit Tests
 
 ### Ishaan
 - [ ] port over entrant user stories
@@ -13,20 +13,20 @@
 - [ ] finish database Mangement class
 - [ ] Integrate various branches together
 
-> ### Cedric
-> - [ ] Progress database Management Class
+### Cedric
+- [ ] Progress database Management Class
 
-> ### Auroni - Ali
-> - [ ] QR Code hash generation
-> - [ ] editing events
+### Auroni - Ali
+- [ ] QR Code hash generation
+- [ ] editing events
 
-> ### Brandon
-> - [ ] Browse and Remove Events
+### Brandon
+- [ ] Browse and Remove Events
 
-> ### Daniyal
-> - [ ] Finishing up the profile page for users 
-> - [ ] Working on setting device ID
-> - [ ] Completing profile pictures when no image selected
+### Daniyal
+- [ ] Finishing up the profile page for users 
+- [ ] Working on setting device ID
+- [ ] Completing profile pictures when no image selected
 
 
 Written by Ishaan C.
