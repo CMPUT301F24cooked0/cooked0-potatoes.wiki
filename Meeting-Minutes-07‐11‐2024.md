@@ -2,24 +2,24 @@
 
 ## TODO
 
-> ### Overall
+### Overall
 > * JavaDocs
 > * Unit Tests
 
 ### Ishaan
->* port over entrant user stories
->* finish device ID implementation
->* finish database Mangement class
->* Integrate various branches together
+> * port over entrant user stories
+> * finish device ID implementation
+> * finish database Mangement class
+> * Integrate various branches together
 
-> ### Cedric
+### Cedric
 > * Progress database Management Class
 
-> ### Auroni - Ali
+### Auroni - Ali
 > * QR Code hash generation
 > * editing events
 
-> ### Brandon
+### Brandon
 > * Browse and Remove Events
 
 
