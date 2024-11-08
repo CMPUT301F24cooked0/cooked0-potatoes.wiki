@@ -7,10 +7,10 @@
 > * Unit Tests
 
 ### Ishaan
-> * port over entrant user stories
-> * finish device ID implementation
-> * finish database Mangement class
-> * Integrate various branches together
+>* port over entrant user stories
+>* finish device ID implementation
+>* finish database Mangement class
+>* Integrate various branches together
 
 > ### Cedric
 > * Progress database Management Class
