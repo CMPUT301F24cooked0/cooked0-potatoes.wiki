@@ -3,7 +3,7 @@
 ## TODO
 
 > ### Overall
-> [] JavaDocs
+> - [] JavaDocs
 > * General Descriptive Comments
 > * Unit Tests
 
