@@ -3,9 +3,9 @@
 ## TODO
 
 ### Overall
-- [ ] JavaDocs
-- [ ] General Descriptive Comments
-- [ ] Unit Tests
+>- [ ] JavaDocs
+>- [ ] General Descriptive Comments
+>- [ ] Unit Tests
 
 ### Ishaan
 - [ ] port over entrant user stories
