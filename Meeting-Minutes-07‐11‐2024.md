@@ -6,7 +6,7 @@
 > * JavaDocs
 > * Unit Tests
 
-> ### Ishaan
+### Ishaan
 > * port over entrant user stories
 > * finish device ID implementation
 > * finish database Mangement class
