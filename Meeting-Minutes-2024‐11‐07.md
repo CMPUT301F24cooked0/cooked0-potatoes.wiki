@@ -23,5 +23,10 @@
 > ### Brandon
 > * Browse and Remove Events
 
+> ### Daniyal
+> * Finishing up the profile page for users 
+> * Working on setting device ID
+> * Completing profile pictures when no image selected
+
 
 Written by Ishaan C.
