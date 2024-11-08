@@ -23,4 +23,4 @@
 > * Browse and Remove Events
 
 
-- Written by Ishaan C
+Written by Ishaan C.
