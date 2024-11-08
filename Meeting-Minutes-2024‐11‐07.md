@@ -4,7 +4,7 @@
 
 > ### Overall
 > - [ ] JavaDocs
-> * General Descriptive Comments
+> [ ] General Descriptive Comments
 > * Unit Tests
 
 > ### Ishaan
