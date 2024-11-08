@@ -65,3 +65,9 @@
 | Responsibilities | Collaborators |
 | - | - |
 | Send notifications to users | User |
+
+## DatabaseManager
+
+| Responsibilities | Collaborators |
+| - | - |
+| Manage database interactions and provide a simple interface for the other classes to use | User, Facility, Event, EntrantPool, EntrantStatus |
