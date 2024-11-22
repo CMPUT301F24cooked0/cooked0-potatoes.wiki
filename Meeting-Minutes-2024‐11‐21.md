@@ -1,4 +1,4 @@
-# Discord Meeting 2024-11-21
+# In Person Meeting 2024-11-21
 
 ## Duration
 
