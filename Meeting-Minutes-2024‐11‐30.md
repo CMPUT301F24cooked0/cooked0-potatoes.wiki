@@ -7,8 +7,8 @@ All members present
 ### Ali
 - Linked event pages
 
-- TODO:
- - Link Waiting List (waiting on Daniyal)
+#### TODO:
+  - Link Waiting List (waiting on Daniyal)
 
 ### Auroni
 - Linking pages with Ali
