@@ -6,6 +6,7 @@ All members present
 ## Updates
 ### Ali
 - Linked event pages
+
 TODO:
  - Link Waiting List (waiting on Daniyal)
 
