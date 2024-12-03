@@ -1,3 +1,1 @@
-
-![cooked0 (1)](https://github.com/user-attachments/assets/b7605e05-10c5-4567-bead-1006b88d4326)
-![Storyboard Sequences: If you can't see the image please try refreshing...](storyboard_sequences.webp)
+![cooked0 (1)](https://github.com/user-attachments/assets/23826ba9-186d-4203-bd62-239da8b8f43c)
